@@ -26,6 +26,7 @@ The model decides when to search, loops multiple times if needed, and writes a c
    ```
    *Note: Gemini free tier allows you to use `gemini-2.5-flash` natively! Get a key at Google AI Studio.*
 
+
 ## Usage
 Run the script natively and follow the interactive prompts!
 
