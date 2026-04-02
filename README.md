@@ -9,7 +9,7 @@ The LLM is given two Tools:
 1. `search_web(query)`: Uses DuckDuckGo to find 5 relevant links.
 2. `scrape_url(url)`: Visits the actual URL and reads the text (acting like a human reading an article).
 
-The model decides when to search, loops multiple times if needed, and writes a comprehensive final report with citations.
+The model decides when to search, loops multiple times if needed, and writes a comprehensive final report with citations
 
 ## Setup Instructions
 
